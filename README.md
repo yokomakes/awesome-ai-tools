@@ -268,6 +268,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [AgentDock](https://agentdock.ai) - Unified infrastructure for AI agents and automation. One API key for all services instead of managing dozens. Build production-ready agents without operational complexity.
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway and token relay written in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
 
 
 ## Code
