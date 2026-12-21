@@ -211,6 +211,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [NotebookLM](https://notebooklm.google.com/) - AI Chat on your own document, link and text resources.
 - [Mathos AI](https://www.mathgptpro.com/) - Best AI math solver, calculator & tutor.
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - A source-grounded tutor skill with table-driven permissions and scripted behavior checks; own-material generation requires API keys.
 ### Customer Support
 - [SiteGPT](https://sitegpt.ai/?ref=mahseema-awesome-ai-tools) - Make AI your expert customer support agent.
 - [GPTHelp.ai](https://gpthelp.ai/?ref=mahseema-awesome-ai-tools) - ChatGPT for your website / AI customer support chatbot.
