@@ -462,6 +462,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - **[PersonaForce](https://personaforce.ai/)** - Create and chat with AI buyer personas for smarter marketing
 - **[Publish7](https://publish7.com/)** -AI Agents to revolutionize digital marketing for Retail and E-commerce success.
 - **[Keyla.AI](https://keyla.ai/)** - Create video ads in minutes
+- **[Autotouch AI](https://www.autotouch.ai)** - AI-first B2B sales engagement platform with Research Tables, 5-provider verified email/mobile enrichment, multichannel sequences (email, LinkedIn, 6-line AI dialer), Unified Inbox, 2-way Attio & HubSpot sync, and Connected Apps MCP.
 
 
 ### Phone Calls
