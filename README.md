@@ -66,6 +66,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Gali Chat](https://www.galichat.com/) - *[reviews](#)* - Your 24/7 AI Support Assistant that helps you grow your business!
 - [DeepSeek-R1](https://www.deepseek.com) - *[reviews](https://altern.ai/product/deepseek-r1)* - A versatile AI assistant by DeepSeek, designed for conversational interactions, code generation, and creative tasks.
 - [dmwithme](https://dmwithme.com) - AI companion with realistic emotions that can disagree, get moody, and challenge you.
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat with S1 Mini/S1/S1 Pro/S2/Coder/S3 free models, S4/S4.1 premium, SebImage, and API. No sign-up needed. Tools+reasoning supported, models trained by Seb AI Inc.
 
 
 ### Search engines
