@@ -80,6 +80,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [MemFree](https://github.com/memfreeme/memfree) - Open Source Hybrid AI Search Engine, Instantly Get Accurate Answers from the Internet, Bookmarks, Notes, and Docs
 - [Refinder AI](https://refinder.ai/) - AI-powered universal search and assistant for work
 - [Agentset.ai](https://agentset.ai/) - Open-source local Semantic Search + RAG for your data
+- [IPtorch](https://iptorch.com/) - Semantic prior-art search and element-by-element claim charts across US (1976+) and EP (1978+) mechanical patents, with a free public remote MCP connector.
 
 ### Local search engines
 
