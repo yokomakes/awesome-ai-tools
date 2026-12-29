@@ -400,6 +400,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [VidTidy](https://vidtidy.cn) - Online AI toolkit for cleaning up your own videos and images: remove burned-in subtitles/watermarks/logos from your own footage, HD restore, transcript extraction, AI authenticity-trace checks, old-photo restoration and ID-photo background swap (13 tools, freemium, 50 free credits on signup).
 
 
 ### Animation
